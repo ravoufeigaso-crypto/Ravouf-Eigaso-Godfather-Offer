@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Godfather Offer — Free Guide by Ravouf Eigaso</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #1A1A2E;
+    --gold: #C9A84C;
+    --gold-light: #e0c070;
+    --offwhite: #F5F5F0;
+    --white: #ffffff;
+    --text: #1A1A2E;
+    --text-light: #4a4a6a;
+    --border: rgba(26,26,46,0.1);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--offwhite);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    line-height: 1.85;
+    overflow-x: hidden;
+  }
+
+  /* ── TOP BAR ── */
+  .top-bar {
+    background: var(--navy);
+    height: 5px;
+    width: 100%;
+  }
+
+  .gold-bar {
+    background: var(--gold);
+    height: 3px;
+    width: 100%;
+  }
+
+  /* ── HEADER ── */
+  .header {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: 18px 0;
+  }
+
+  .header-inner {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .header-name {
+    font-family: 'Cinzel', serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.15em;
+    color: var(--navy);
+  }
+
+  .header-tag {
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--text-light);
+  }
+
+  /* ── HERO BAND ── */
+  .hero-band {
+    background: var(--navy);
+    padding: 64px 24px;
+    text-align: center;
+  }
+
+  .hero-eyebrow {
+    font-size: 0.65rem;
+    letter-spacing: 0.5em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 20px;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .hero-title {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    font-weight: 700;
+    color: var(--offwhite);
+    line-height: 1.1;
+    margin-bottom: 16px;
+  }
+
+  .hero-title span { color: var(--gold); }
+
+  .hero-sub {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.2rem;
+    color: rgba(245,245,240,0.65);
+    max-width: 500px;
+    margin: 0 auto 32px;
+    line-height: 1.7;
+  }
+
+  .hero-tag {
+    display: inline-block;
+    padding: 8px 20px;
+    border: 1px solid rgba(201,168,76,0.4);
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  /* ── MAIN CONTENT ── */
+  .main {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 56px 24px;
+  }
+
+  /* ── BODY TEXT ── */
+  p {
+    color: var(--text-light);
+    font-size: 1rem;
+    line-height: 1.95;
+    margin-bottom: 1.4rem;
+  }
+
+  p strong {
+    color: var(--navy);
+    font-weight: 500;
+  }
+
+  p em {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.05rem;
+  }
+
+  /* ── SECTION LABELS ── */
+  .label {
+    font-size: 0.62rem;
+    letter-spacing: 0.45em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+    font-family: 'DM Sans', sans-serif;
+    display: block;
+  }
+
+  /* ── DIVIDERS ── */
+  .divider {
+    width: 48px;
+    height: 2px;
+    background: var(--gold);
+    margin: 32px 0;
+  }
+
+  .full-divider {
+    width: 100%;
+    height: 1px;
+    background: var(--border);
+    margin: 40px 0;
+  }
+
+  /* ── PULL QUOTE ── */
+  .pull-quote {
+    border-left: 3px solid var(--gold);
+    padding: 18px 24px;
+    margin: 32px 0;
+    background: var(--white);
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.2rem;
+    color: var(--navy);
+    line-height: 1.75;
+  }
+
+  /* ── INSIDE BOX ── */
+  .inside-box {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--navy);
+    padding: 32px 36px;
+    margin: 36px 0;
+  }
+
+  .inside-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 16px;
+  }
+
+  .inside-list li {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 0.92rem;
+    color: var(--text-light);
+    line-height: 1.7;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+    width: 100%;
+  }
+
+  .inside-list li::before {
+    flex-shrink: 0;
+    width: 20px;
+  }
+
+  .inside-list li:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .inside-list li::before {
+    content: '—';
+    color: var(--gold);
+    font-size: 0.85rem;
+    padding-top: 2px;
+    flex-shrink: 0;
+    width: 20px;
+  }
+
+  .inside-list li strong {
+    color: var(--navy);
+    font-weight: 500;
+  }
+
+  /* ── FOR LIST ── */
+  .for-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px 0;
+  }
+
+  .for-list li {
+    padding: 14px 18px 14px 44px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    font-size: 0.92rem;
+    color: var(--text-light);
+    line-height: 1.7;
+    position: relative;
+  }
+
+  .for-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 16px;
+    top: 15px;
+    color: var(--gold);
+    font-size: 0.85rem;
+    font-weight: bold;
+  }
+
+  /* ── SCARCITY ── */
+  .scarcity {
+    background: var(--navy);
+    padding: 24px 28px;
+    margin: 36px 0;
+  }
+
+  .scarcity p {
+    color: rgba(245,245,240,0.65);
+    font-size: 0.88rem;
+    margin: 0;
+    line-height: 1.8;
+  }
+
+  .scarcity strong {
+    color: var(--gold);
+    font-weight: 500;
+  }
+
+  /* ── CTA ── */
+  .cta-wrap {
+    text-align: center;
+    margin: 44px 0;
+  }
+
+  .cta-button {
+    display: inline-block;
+    padding: 1.15rem 3.2rem;
+    background: var(--navy);
+    color: var(--offwhite);
+    font-family: 'Cinzel', serif;
+    font-size: 0.82rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.3s;
+    border: 2px solid var(--navy);
+  }
+
+  .cta-button:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--navy);
+    transform: translateY(-2px);
+  }
+
+  .cta-note {
+    font-size: 0.72rem;
+    color: var(--text-light);
+    margin-top: 12px;
+    letter-spacing: 0.05em;
+  }
+
+  /* ── SIGNATURE ── */
+  .signature {
+    padding: 32px 0 0;
+    border-top: 1px solid var(--border);
+    margin-top: 40px;
+  }
+
+  .sig-name {
+    font-family: 'Cinzel', serif;
+    font-size: 1rem;
+    color: var(--navy);
+    letter-spacing: 0.08em;
+    margin-bottom: 4px;
+  }
+
+  .sig-title {
+    font-size: 0.72rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--text-light);
+    margin-bottom: 12px;
+  }
+
+  .sig-contact {
+    font-size: 0.82rem;
+    color: var(--text-light);
+  }
+
+  .sig-contact a {
+    color: var(--gold);
+    text-decoration: none;
+  }
+
+  /* ── FOOTER ── */
+  .footer {
+    background: var(--navy);
+    padding: 20px 24px;
+    margin-top: 0;
+  }
+
+  .footer-inner {
+    max-width: 640px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .footer p {
+    font-size: 0.68rem;
+    color: rgba(245,245,240,0.25);
+    letter-spacing: 0.08em;
+    margin: 0;
+  }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .fade { opacity: 0; animation: fadeUp 0.7s ease forwards; }
+  .d1 { animation-delay: 0.1s; }
+  .d2 { animation-delay: 0.25s; }
+  .d3 { animation-delay: 0.4s; }
+  .d4 { animation-delay: 0.55s; }
+  .d5 { animation-delay: 0.7s; }
+
+  @media (max-width: 640px) {
+    .header-inner { padding: 0 16px; }
+    .main { padding: 40px 16px; }
+    .inside-box { padding: 24px 20px; }
+    .footer-inner { flex-direction: column; gap: 8px; text-align: center; }
+    .hero-band { padding: 48px 16px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="top-bar"></div>
+<div class="gold-bar"></div>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="header-inner">
+    <span class="header-name">Ravouf Eigaso</span>
+    <span class="header-tag">Sales Page Copywriter</span>
+  </div>
+</div>
+
+<!-- HERO BAND -->
+<div class="hero-band">
+  <p class="hero-eyebrow fade d1">You requested this — here it is</p>
+  <h1 class="hero-title fade d2">The <span>Godfather</span> Offer</h1>
+  <p class="hero-sub fade d3">How to build an offer so good, people feel stupid saying no — even before you write a single word of copy.</p>
+  <div class="fade d4">
+    <span class="hero-tag">Free Guide · 7 Pages · No Opt-In</span>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+  <!-- HOOK -->
+  <div class="fade d2">
+    <p>Before I give you the download link — I need to tell you something that most people teaching offer-building will never say out loud.</p>
+    <p><strong>Most offers fail before the copywriter ever touches them.</strong></p>
+    <p>Not because the service is bad. Not because the market is saturated. Not because the price is wrong.</p>
+    <p>Because the offer was never built around how buyers actually make decisions when real money is on the line.</p>
+  </div>
+
+  <div class="pull-quote fade d3">
+    "The offer that wins is never the most impressive one. It is the one that makes the buyer feel the cost of saying no more clearly than the cost of saying yes."
+  </div>
+
+  <div class="fade d3">
+    <p>Buyers do not wake up looking for a copywriter, a coach, or a consultant. They wake up with a painful problem that is already costing them something — money, clients, time, certainty.</p>
+    <p>When your offer describes <em>what you do</em> instead of <em>what pain you remove</em> — the buyer's brain does not prioritise it. And when the brain does not prioritise something, it delays the decision. That delay is what people call low conversions.</p>
+    <p>Inside this guide, I break down exactly how to fix that — permanently. Here is what is waiting for you:</p>
+  </div>
+
+  <!-- WHAT'S INSIDE -->
+  <div class="inside-box fade d3">
+    <span class="label">What is inside</span>
+    <ul class="inside-list">
+      <li><strong>The Core Problem</strong> — Why most offers fail before the copywriter touches them, and the psychological truth behind every buying decision</li>
+      <li><strong>The 3 Controls</strong> — Attention, Frame, and Loss. What you are really controlling in your buyer's mind — and how to do it deliberately</li>
+      <li><strong>The Godfather Shift</strong> — The single positioning move that turns scepticism into curiosity and makes your offer impossible to compare to others</li>
+      <li><strong>The 80/20 Structure</strong> — How to structure any offer message so buyers feel like they are escaping pain rather than chasing a dream</li>
+      <li><strong>The 3-Check Pre-Launch Test</strong> — Run this before every launch. If your offer does not pass all three, do not launch. Fix it first.</li>
+    </ul>
+  </div>
+
+  <div class="full-divider"></div>
+
+  <!-- WHO THIS IS FOR -->
+  <div class="fade d4">
+    <span class="label">This is for you if</span>
+    <ul class="for-list">
+      <li>You sell a service or expertise online and your offer is not converting the way it should</li>
+      <li>You have tried rewriting your copy, tweaking your price, or changing your niche — and nothing changed</li>
+      <li>You want to understand the psychology behind why buyers say yes — not just tactics to copy without understanding</li>
+      <li>You are building something from scratch and want to get the offer right before you build everything else on top of it</li>
+    </ul>
+  </div>
+
+  <div class="full-divider"></div>
+
+  <!-- RECIPROCITY / SCARCITY -->
+  <div class="scarcity fade d4">
+    <p>This guide is completely free. No email required. No form to fill. The thinking inside it — the 3 Controls, the Godfather Shift, the 80/20 structure — <strong>took years of studying what actually works in high-ticket markets.</strong> You are getting it now at no cost because I would rather you see the quality of how I think before we ever talk about working together.</p>
+  </div>
+
+  <!-- CLOSE THE LOOP -->
+  <div class="fade d5">
+    <p>Click the button below. The PDF opens immediately.</p>
+    <p>Read it. Apply the 3-Check Test to your current offer. See what it surfaces.</p>
+    <p>And if what you find makes you want a second pair of eyes on your sales page — <strong>you know where to find me.</strong></p>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-wrap fade d5">
+    <a href="https://drive.google.com/file/d/1NUxt1DchQTDFpA-NQiQtgNSHIPgBHe6G/view?usp=sharing" target="_blank" class="cta-button">Download the Free Guide</a>
+    <p class="cta-note">PDF · 7 pages · Opens immediately · No email required</p>
+  </div>
+
+  <!-- SIGNATURE -->
+  <div class="signature fade d5">
+    <p style="margin-bottom: 16px; color: var(--text-light); font-size: 0.95rem;">Talk soon,</p>
+    <p class="sig-name">Ravouf Eigaso</p>
+    <p class="sig-title">Sales Page Copywriter · High-Ticket Offers</p>
+    <p class="sig-contact">
+      <a href="https://www.linkedin.com/in/ravouf-eigaso-30417b410/" target="_blank">LinkedIn</a>
+      &nbsp;·&nbsp;
+      <a href="mailto:ravoufeigaso@gmail.com">ravoufeigaso@gmail.com</a>
+    </p>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="footer-inner">
+    <p>© 2026 Ravouf Eigaso · Sales Page Copywriter</p>
+    <p>Free to share. Not for resale.</p>
+  </div>
+</div>
+
+</body>
+</html>
